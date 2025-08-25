@@ -22,13 +22,13 @@ Medical studies San Antonio are contributing to groundbreaking discoveries in th
 
 Participating in a clinical trial offers numerous [benefits for patients struggling with dry eyes syndrome San Antonio](https://www.sunresearch.com/sjogrens-syndrome). These benefits include:
 
-** •	Access to Cutting-Edge Treatments:** Patients can receive innovative treatments before they become publicly available.
+**•	Access to Cutting-Edge Treatments:** Patients can receive innovative treatments before they become publicly available.
 
-** •	Personalized Care:** Clinical trials involve close monitoring by healthcare professionals, ensuring that patients receive specialized attention.
+**•	Personalized Care:** Clinical trials involve close monitoring by healthcare professionals, ensuring that patients receive specialized attention.
 
-** •	Contributing to Medical Advancements:** Participants play a key role in helping researchers develop better treatments for future generations.
+**•	Contributing to Medical Advancements:** Participants play a key role in helping researchers develop better treatments for future generations.
 
-** •	Cost Savings:** Many clinical trials cover treatment costs, reducing the financial burden on patients.
+**•	Cost Savings:** Many clinical trials cover treatment costs, reducing the financial burden on patients.
 
 ### What to Expect When Joining a Clinical Trial
 
