@@ -33,12 +33,19 @@ The relationship between chronic disease and anemia is complex, and treating the
 The symptoms of pediatric anemia can vary depending on the severity of the condition. Common signs to look for include:
 
 •	Fatigue or lethargy
+
 •	Pale skin and mucous membranes
+
 •	Shortness of breath or rapid breathing
+
 •	Dizziness or lightheadedness
+
 •	Irritability or mood changes
+
 •	Poor appetite or weight loss
+
 •	Delayed growth and development
+
 •	Weakness or reduced physical activity
 
 If you notice any of these symptoms in your child, it’s important to seek medical advice. A healthcare professional will conduct tests, including a blood test, to diagnose the condition and determine its underlying cause.
